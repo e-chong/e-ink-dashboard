@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "generated": "2026-12-26T15:30:00-08:00",
+ "current": "sports",
+ "order": [
+  "morning",
+  "sports",
+  "news"
+ ],
+ "screens": {
+  "morning": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/morning.rgb565",
+   "sha256": "a09b8e676a8c4a21f9eb229ba37244d640d4cb8e74b01310155a0de63b9bbfbd"
+  },
+  "cocktail": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/cocktail.rgb565",
+   "sha256": "4ce12427c34d9fa0000813e83f352ca52965d88cdd2927e8671052dec6df1d89"
+  },
+  "recipe": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/recipe.rgb565",
+   "sha256": "d1d5dc861a5039744e5c524ec3bfdecdcb62fa5b20c2584a655377b96ce8a677"
+  },
+  "news": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/news.rgb565",
+   "sha256": "c8716c33ef6965639edf2c1282dda8a464d7c6354833f11819f4456877f02bd8"
+  },
+  "watchlist": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/watchlist.rgb565",
+   "sha256": "34250faf6fe4cfe1008a8c09a7a8ed40baa73d1927e8045734c0facaf779f44e"
+  },
+  "sports": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/sports.rgb565",
+   "sha256": "5f2d307ee7a571a2d7d84d9e6f65c435e4cfc2d25a4f555766a06a7be973cde7"
+  },
+  "sky": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/sky.rgb565",
+   "sha256": "ba52efc5f11fa6128d5e9d1c39fc8016810fa1199a94a5871086295850adde93"
+  },
+  "history": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/history.rgb565",
+   "sha256": "3743d048d07cee6cd3e3417ca59e7a2e1eb453671c5596dd34a9e81e21a9f619"
+  },
+  "tides": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/tides.rgb565",
+   "sha256": "a6b423feee2f1cd0955c78c0abb46b6104bccbde0311acf09c154a90be56c406"
+  },
+  "art": {
+   "url": "https://raw.githubusercontent.com/e-chong/e-ink-dashboard/master/art.rgb565",
+   "sha256": "190bd254a4563e6bfc6a79f38788905c54505908793ae712ca3f76337fbf7903"
+  }
+ }
+}
